@@ -6,6 +6,9 @@ node_modules/
 # Expo
 .expo/
 dist/
+*.apk
+*.aab
+*.keystore
 web-build/
 expo-env.d.ts
 
